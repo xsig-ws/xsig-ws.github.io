@@ -4,6 +4,7 @@ bg: grey
 color: white
 fa-icon: check-square-o
 lang: en
+year: 2027
 display: true
 ---
 
@@ -27,8 +28,19 @@ display: true
 
 ---
 
-### Program Committee
+### Program Committee (PC)
 
+| Program Chair | YOKOYAMA, Daisaku | (Meiji University) |
+| Program Vice-Chair | SATO, Masayuki | (Tohoku University) |
+| | YOSHIMURA, Takeshi | (IBM Research - Tokyo) |
+| | UMEMOTO, Kazutoshi | (SB Intuitions) |
+| Poster Chair | ODAJIMA, Tetsuya | (Fujitsu) |
+| Program Secretary | MIYAJIMA, Takaaki | (Meiji University) |
+
+
+
+<!--
+Previous committee roster (reference):
 | Program Chair | IRIE, Hidetsugu | (The University of Tokyo) |
 | Program Vice-Chair | AKIYAMA, Soramichi | (Ritsumeikan University) |
 | | NEMOTO, Jun | (Scalar) |
@@ -87,8 +99,7 @@ display: true
 | | Shinji Yoshida | (Osaka University) |
 | | Reina Sasaki | (Ochanomizu University) |
 | | Shogo Takata | (Tokyo University of Agriculture and Technology) |
-
-
+-->
 ---
 
 ### Technical Sponsors
