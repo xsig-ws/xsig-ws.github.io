@@ -5,7 +5,7 @@ color: white
 fa-icon: check-square-o
 lang: en
 year: 2027
-display: true
+display: false
 ---
 
 ## Registration

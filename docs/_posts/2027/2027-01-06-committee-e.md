@@ -105,10 +105,10 @@ Previous committee roster (reference):
 ### Technical Sponsors
 
 | Sponsors | Information Processing Society of Japan (IPSJ) | SIG System Architecture |(ARC)|
+| | | SIG Databases and Data Science | (DBS) |
 | | | SIG High-Performance Computing | (HPC)|
 | | | SIG System Software and Operating System |(OS)|
 | | | SIG Programming | (PRO) |
-| | | SIG Databases and Data Science | (DBS) |
 | |The Institute of Electronics, Information and Communication Engineers (IEICE)  | Technical Committee on Reconfigurable Systems | (RECONF) |
 | Co-Sponsors | Institute of Electrical and Electronics Engineers (IEEE) | Computer Society Tokyo/Japan Joint Chapter |
 | Support | The Institute of Electronics, Information and Communication Engineers (IEICE) | Technical Committee on Computer System | (CPSY) |
